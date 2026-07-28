@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Newsletter sign-up form with success message</title>
+
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+
+  <main class="card" id="card">
+    <section class="form-side" id="formSide">
+
+      <div class="illustration">
+        <img src="./assets/images/illustration-sign-up-desktop.svg" alt="">
+      </div>
+
+      <div class="content">
+        <h1>Stay updated!</h1>
+
+        <p class="intro">
+          Join 60,000+ product managers receiving monthly updates on:
+        </p>
+
+        <ul class="benefits">
+          <li>
+            <img src="./assets/images/icon-list.svg" alt="">
+            <span>Product discovery and building what matters</span>
+          </li>
+          <li>
+            <img src="./assets/images/icon-list.svg" alt="">
+            <span>Measuring to ensure updates are a success</span>
+          </li>
+          <li>
+            <img src="./assets/images/icon-list.svg" alt="">
+            <span>And much more!</span>
+          </li>
+        </ul>
+
+        <form id="signupForm" novalidate>
+          <div class="email-row">
+            <label for="email">Email address</label>
+            <span class="error-text" id="errorText">Valid email required</span>
+          </div>
+
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="email@company.com"
+            autocomplete="email"
+          >
+
+          <button type="submit">Subscribe to monthly newsletter</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="success-side" id="successSide" hidden>
+      <div class="success-content">
+      <img src="./assets/images/icon-success.svg" alt="" class="success-icon">
+      <h1>Thanks for subscribing!</h1>
+      <p>
+        A confirmation email has been sent to
+        <strong id="submittedEmail">email@company.com</strong>.
+        Please open it and click the button inside to confirm your subscription.
+      </p>
+      </div>
+
+      <button type="button" id="dismissBtn">Dismiss message</button>
+    </section>
+
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
